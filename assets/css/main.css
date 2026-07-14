@@ -136,6 +136,7 @@
 .journey-form-footer{display:flex;align-items:center;gap:18px;margin-bottom:0!important}
 .journey-form-footer span{font-size:12px;color:var(--muted)}
 .journey-form .form-status{margin:12px 0 0;color:var(--green)}
+header.header:before { position: absolute; inset: 0; content: ""; background: rgb(255 255 255 / 10%); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: background 220ms ease, border-color 220ms ease, box-shadow 220ms ease, backdrop-filter 220ms ease; z-index: -1;}
 
 @media(max-width:1180px){
   .destination-feature{min-height:510px}.destination-cruise{grid-template-columns:1fr 1fr}.journey-planner-card{grid-template-columns:1fr}.journey-planner-copy,.journey-form{padding:46px}
