@@ -29,7 +29,7 @@
 .field:first-child{padding-left:4px}.field:nth-of-type(4){border-right:0}
 .field-icon{width:19px;height:19px;color:#b18b4f}.field-icon svg{stroke-width:1.55}
 .field label{color:#9a7a4e;font-size:10.5px;letter-spacing:.11em;margin-bottom:7px}
-.field select,.field input{appearance:none;border:0;width:100%;min-height:28px;padding:0 24px 0 0;background-color:transparent;color:#282320;font:500 15px/1.35 Inter,Arial,sans-serif;outline:0;white-space:nowrap;text-overflow:ellipsis}
+.field select,.field input{appearance:none;border:0;width:100%;min-height:28px;padding:0;background-color:transparent;color:#282320;font:500 15px/1.35 Inter,Arial,sans-serif;outline:0;white-space:nowrap;text-overflow:ellipsis}
 .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237f2629' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center;background-size:14px}
 .date-control::placeholder{color:#282320;opacity:1}.date-control::-webkit-calendar-picker-indicator{opacity:.45;cursor:pointer}
 .booking .btn{align-self:center;min-height:56px;margin:6px 0 6px 18px;padding:0 28px;border-radius:12px;box-shadow:none;white-space:nowrap}
